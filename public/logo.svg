@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dounao brand symbol">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5" />
+      <stop offset="0.55" stop-color="#6d28d9" />
+      <stop offset="1" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#e0e7ff" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5b4fc" />
+      <stop offset="1" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+
+  <path d="M130 250c-30-14-44-50-28-78 15-27 48-36 74-22 10-30 40-50 72-44 26 5 45 23 52 47 30-10 63 3 76 30 14 29 3 62-24 77 28 15 39 49 24 76-14 26-44 37-71 25-11 28-39 47-70 44-29-3-50-22-58-49-28 10-60-2-74-28-15-27-6-58 21-75z" fill="#ffffff" opacity="0.06" />
+
+  <g>
+    <rect x="102" y="132" width="216" height="278" rx="44" fill="#312e81" opacity="0.6" transform="rotate(-12 210 271)" />
+    <rect x="136" y="114" width="216" height="278" rx="44" fill="#4338ca" opacity="0.9" transform="rotate(6 244 253)" />
+    <rect x="170" y="96" width="216" height="278" rx="44" fill="url(#card)" transform="rotate(-3 278 235)" />
+  </g>
+
+  <g fill="none" stroke="url(#stroke)" stroke-width="9" stroke-linecap="round" opacity="0.8">
+    <path d="M196 176h54l22-22" />
+    <path d="M196 232h76l20 20" />
+    <path d="M196 288h54l22-22" />
+    <path d="M334 176h-26l-18 18" />
+    <path d="M340 282h-30l-20-20" />
+  </g>
+  <g fill="#6366f1">
+    <circle cx="276" cy="154" r="10" />
+    <circle cx="296" cy="252" r="10" />
+    <circle cx="276" cy="266" r="10" />
+    <circle cx="334" cy="176" r="10" />
+    <circle cx="340" cy="282" r="10" />
+  </g>
+
+  <path d="M344 374l40-40-40-40" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M384 334h-60" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" />
+</svg>

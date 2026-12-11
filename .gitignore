@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+
+# Build output
+dist/
+functions/lib/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+functions/.env
+functions/.env.*
+!functions/.env.example
+
+# Firebase and tooling caches
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Browser / test artefacts
+.playwright-cli/
+duel-*.yaml
+*.log
+
+# Generated exports
+data/published-games.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

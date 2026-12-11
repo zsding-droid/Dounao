@@ -1,0 +1,44 @@
+{
+  "name": "dounao",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build && tsx scripts/prerender-games.ts",
+    "prebuild": "npm run sync:seeds && npm run validate:games && npm run validate:scoring && npm run validate:duels && npm --prefix functions run build",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "tsc --noEmit",
+    "validate:games": "tsx scripts/validate-games.ts",
+    "validate:moderation": "tsx scripts/validate-moderation.ts",
+    "validate:scoring": "tsx scripts/validate-scoring.ts",
+    "validate:duels": "tsx scripts/validate-duels.ts",
+    "sync:templates": "tsx scripts/sync-template-manifest.ts",
+    "sync:seeds": "npm run sync:templates && tsx scripts/sync-seed-definitions.ts",
+    "export:published": "tsx functions/scripts/export-published-games.ts",
+    "prerender:games": "tsx scripts/prerender-games.ts"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "firebase": "12.9.0",
+    "i18next": "^25.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^15.6.1",
+    "react-router-dom": "^7.13.0",
+    "tailwindcss": "^4.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "tsx": "^4.20.0"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7"
+  }
+}

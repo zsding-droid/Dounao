@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{TITLE}} — Dounao</title>
+<meta name="description" content="{{DESCRIPTION}}" />
+<link rel="canonical" href="https://dounao.renso.io/jeu/{{SLUG}}" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="{{TITLE}} — Dounao" />
+<meta property="og:description" content="{{DESCRIPTION}}" />
+<meta property="og:url" content="https://dounao.renso.io/jeu/{{SLUG}}" />
+<meta property="og:site_name" content="Dounao" />
+<meta property="twitter:card" content="summary" />
+<meta name="theme-color" content="#0f172a" />
+<script type="application/ld+json">{{JSONLD}}</script>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100dvh; background: #0f172a; color: #e2e8f0;
+    font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  a { color: #818cf8; }
+  h1 { font-size: clamp(28px, 6vw, 44px); line-height: 1.1; margin: 0 0 12px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  p { color: #cbd5e1; }
+  .meta { color: #818cf8; font-size: 12px; text-transform: uppercase; letter-spacing: .16em; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+  .fact { border: 1px solid #334155; border-radius: 999px; padding: 6px 12px; font-size: 13px; color: #94a3b8; }
+  .cta {
+    display: inline-block; margin-top: 24px; background: #6366f1; color: #fff;
+    text-decoration: none; font-weight: 700; border-radius: 999px; padding: 14px 24px;
+  }
+  .back { display: inline-block; margin-top: 16px; font-size: 14px; }
+  .ai-notice {
+    border: 1px solid #6d28d9; border-radius: 12px; padding: 10px 14px;
+    background: #2e1065; color: #ddd6fe; font-size: 13px; margin: 16px 0;
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="meta">Mini-jeu cérébral · {{CATEGORY}}</p>
+  <h1>{{TITLE}}</h1>
+  <p>{{DESCRIPTION}}</p>
+
+  <div class="facts">
+    <span class="fact">Durée : {{DURATION}} s</span>
+    <span class="fact">Difficulté : {{DIFFICULTY}}</span>
+    <span class="fact">{{ROUND_COUNT}}</span>
+    <span class="fact">Langue : {{LANGUAGE}}</span>
+  </div>
+  {{AI_NOTICE}}
+
+  <h2>Règles</h2>
+  <p>{{RULES}}</p>
+
+  <h2>Comment jouer</h2>
+  <p>Ce mini-jeu se joue dans Dounao, une application web d'entraînement cérébral en sessions courtes. Lancez la partie pour commencer le chronomètre.</p>
+
+  <a class="cta" href="/play/{{SLUG}}">Lancer le jeu</a>
+  <br />
+  <a class="back" href="/">Retour au feed Dounao</a>
+</main>
+</body>
+</html>
