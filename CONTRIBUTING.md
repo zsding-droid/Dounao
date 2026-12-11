@@ -4,6 +4,8 @@ Merci de travailler sur Dounao. Ce document décrit le flux collaboratif minimal
 
 ## Installation locale
 
+Node.js 22 ou supérieur est requis, ainsi que npm 10+.
+
 ```bash
 npm ci
 npm ci --prefix functions

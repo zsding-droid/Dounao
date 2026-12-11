@@ -15,6 +15,8 @@ Les deux baselines sont centralisées dans `src/brand.ts`. Le domaine `dounao.re
 
 ## Démarrage rapide
 
+Node.js 22 ou supérieur est requis (`firebase-admin` 14.x).
+
 ```bash
 cd C:/DisqueD/Famitask/Dounao
 npm install
