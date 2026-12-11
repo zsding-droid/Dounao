@@ -24,6 +24,16 @@ npm run dev
 
 Les variables `VITE_FIREBASE_*` sont optionnelles en développement : sans elles, l'app fonctionne en **mode démo local** (compte, suivis et brouillons stockés dans `localStorage`). Pour activer les comptes réels, renseigner `.env.local`. Le projet Firebase par défaut dans `.firebaserc` est `dounao-dev`, à remplacer.
 
+## Dépôt et collaboration
+
+- Dépôt privé : <https://github.com/zsding-droid/Dounao>
+- Branche de référence : `main`, synchronisée avec `C:/DisqueD/Famitask/Dounao`.
+- Aucun push direct : travailler dans une branche `feature/`, `fix/` ou `chore/`, puis ouvrir une PR vers `main`.
+- La CI GitHub Actions rejoue le typecheck, les quatre validations, le build et l'audit de production sur chaque PR et sur `main`.
+- Le modèle de PR et les règles détaillées sont dans `.github/PULL_REQUEST_TEMPLATE.md` et `CONTRIBUTING.md`.
+
+La protection native de branche nécessite un plan GitHub Pro ou un dépôt public. Le dépôt reste privé : la règle « PR obligatoire » est donc appliquée par convention et vérifiée en relecture.
+
 ## Génération IA
 
 Le client n'appelle jamais TokenHub directement. La clé reste dans Secret Manager :
