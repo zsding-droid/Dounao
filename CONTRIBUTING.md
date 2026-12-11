@@ -16,7 +16,8 @@ Copier `.env.example` vers `.env` si un backend Firebase réel est nécessaire. 
 
 ## Branches
 
-- `main` est la seule branche de référence. Elle est protégée : aucun push direct.
+- `main` est la seule branche de référence. Règle d'équipe : aucun push direct.
+- La protection native GitHub n'est pas active sur ce dépôt privé gratuit. Elle est donc appliquée en relecture ; si le dépôt passe en public ou en plan Pro, activer la protection avec PR obligatoire et check `build`.
 - Créer une branche par sujet : `feature/<sujet>`, `fix/<sujet>`, `chore/<sujet>`.
 - Garder les branches courtes et les PR petites (une préoccupation par PR).
 
@@ -36,6 +37,18 @@ Régénérer le catalogue de seeds
 2. Remplir le modèle de PR, surtout la section « Moteurs et générateurs impactés ».
 3. La CI doit être verte avant merge : typecheck, validations, build, audit de production.
 4. Un squash merge est utilisé pour garder un historique linéaire ; les branches fusionnées sont supprimées automatiquement.
+
+## Documentation
+
+L'index est [`docs/README.md`](docs/README.md). Toute PR qui change le comportement, les commandes, les routes, les blockers ou l'architecture doit mettre à jour le document concerné dans la même PR :
+
+- `docs/PRODUCT.md` pour le parcours ou le périmètre ;
+- `docs/ARCHITECTURE.md` pour un moteur, le scoring, le runtime ou un fournisseur IA ;
+- `docs/STATUS.md` pour une tâche terminée, une tâche restante ou un blocker levé ;
+- `docs/GO-NO-GO.md` pour un critère de lancement ;
+- `CHANGELOG.md` pour un jalon important.
+
+La CI ne vérifie pas la fraîcheur de la documentation : c'est un point de relecture obligatoire.
 
 ## Ajouter ou modifier un moteur de mini-jeu
 

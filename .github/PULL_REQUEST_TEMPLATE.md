@@ -26,6 +26,7 @@
 - [ ] `npm run validate:games`, `validate:scoring`, `validate:duels`, `validate:moderation` passent
 - [ ] Artefacts générés resynchronisés (`npm run sync:seeds` si `seeds.ts` a changé)
 - [ ] Parcours navigateur vérifié si l'UI ou le runtime a changé
+- [ ] Documentation mise à jour dans `docs/` et `CHANGELOG.md` si le comportement ou un jalon change
 - [ ] Aucun secret, `.env` ou artefact de test ajouté
 
 ## Remarques pour le relecteur

@@ -9,17 +9,27 @@ PWA de mini-jeux cérébraux de moins de 60 secondes, avec feed vertical swipe, 
 - **Baseline EN :** Swipe, play, challenge your brain.
 - **Logo :** symbole abstrait sans lettres ni caractères, inspiré d'une pile de cartes swipe et d'un circuit cérébral.
   - SVG PWA : `public/logo.svg` et `public/icon.svg`
-  - Image raster : `deliverables/dounao/logo-dounao.png`
+  - Images raster : `public/icon.png` (1024 px), `public/icon-512.png` et `public/icon-192.png`
 
 Les deux baselines sont centralisées dans `src/brand.ts`. Le domaine `dounao.renso.io` est le nom visé ; la DNS et l'hébergement doivent être alignés avant déploiement.
 
+## Documentation
+
+- [`docs/PRODUCT.md`](docs/PRODUCT.md) — vision, parcours, périmètre et règles produit.
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — moteurs, générateurs IA, données et sécurité.
+- [`docs/STATUS.md`](docs/STATUS.md) — tâches terminées, tâches restantes, blockers et risques.
+- [`docs/GO-NO-GO.md`](docs/GO-NO-GO.md) — décision de lancement et plan de soft launch.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — branches, PR et validations.
+- [`CHANGELOG.md`](CHANGELOG.md) — jalons livrés.
+
 ## Démarrage rapide
 
-Node.js 22 ou supérieur est requis (`firebase-admin` 14.x).
+Node.js 22 ou supérieur est requis (`firebase-admin` 14.x). Le dépôt est privé : un accès collaborateur est nécessaire.
 
 ```bash
-cd C:/DisqueD/Famitask/Dounao
-npm install
+git clone https://github.com/zsding-droid/Dounao.git
+cd Dounao
+npm ci
 cp .env.example .env.local
 npm run dev
 ```
@@ -29,10 +39,11 @@ Les variables `VITE_FIREBASE_*` sont optionnelles en développement : sans elles
 ## Dépôt et collaboration
 
 - Dépôt privé : <https://github.com/zsding-droid/Dounao>
-- Branche de référence : `main`, synchronisée avec `C:/DisqueD/Famitask/Dounao`.
+- Branche de référence : `main`, toujours alignée sur `origin/main`.
 - Aucun push direct : travailler dans une branche `feature/`, `fix/` ou `chore/`, puis ouvrir une PR vers `main`.
 - La CI GitHub Actions rejoue le typecheck, les quatre validations, le build et l'audit de production sur chaque PR et sur `main`.
 - Le modèle de PR et les règles détaillées sont dans `.github/PULL_REQUEST_TEMPLATE.md` et `CONTRIBUTING.md`.
+- L'index de la documentation collaborative est [`docs/README.md`](docs/README.md).
 
 La protection native de branche nécessite un plan GitHub Pro ou un dépôt public. Le dépôt reste privé : la règle « PR obligatoire » est donc appliquée par convention et vérifiée en relecture.
 
@@ -160,8 +171,8 @@ React 18, Vite 6, TypeScript 5.8, Tailwind 4, React Router 7, Firebase 12.9, Zod
 
 ## État
 
-Semaines 1 à 11 livrées et semaine 12 préparée : socle, schéma et 6 templates, runtime sandboxé, feed swipe, pages publiques prérendues, comptes, profils, suivi, soumission, générateur IA avec playtest, modération, publication effective, CMP, emplacements AdSense, analytics consentis, scores validés côté serveur, classements, duels, polish PWA, mode mineur, soft launch déterministe et export des jeux publiés.
+Semaines 1 à 12 livrées ou préparées : socle, 6 templates, runtime sandboxé, feed swipe, pages publiques prérendues, comptes, profils, suivi, soumission, générateur IA avec playtest, modération, publication effective, CMP, emplacements AdSense, analytics consentis, scores validés côté serveur, classements, duels, polish PWA, mode mineur, soft launch déterministe, export des jeux publiés et dépôt GitHub avec CI.
 
-En attente : certification CMP, IDs de slots AdSense, clé PostHog, projet Firebase réel, claims modérateurs, DNS/domaine, DPIA, revue device et soumission AdSense. Décision détaillée : `C:/DisqueD/Famitask/deliverables/dounao/go-no-go-2026-11-21.md`.
+Décision actuelle : **No-Go public, Go technique**. Les tâches terminées, les blockers B1–B10 et le backlog sont suivis dans [`docs/STATUS.md`](docs/STATUS.md) et [`docs/GO-NO-GO.md`](docs/GO-NO-GO.md).
 
-Rapport complet : `C:/DisqueD/Famitask/deliverables/dounao/point-avancement-2026-11-19.md`.
+Un avis `moderate` sur `i18next` reste à traiter via une migration majeure ; il n'est pas bloquant pour le seuil `high` de la CI.
